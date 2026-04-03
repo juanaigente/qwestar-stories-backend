@@ -1,0 +1,16 @@
+.venv
+.envs
+.env
+sql_app.db
+.postgres_data_base
+.idea
+.DS_Store
+*.pyc
+__pycache__
+.src/DS_Store
+src/serviceAccountKey.json
+src/alembic.ini
+nginx/ssl/cert.pem
+nginx/ssl/privkey.pem
+/upload-image.sh
+/src/credentials.json
